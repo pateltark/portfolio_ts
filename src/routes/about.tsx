@@ -50,9 +50,12 @@ function AboutPage() {
               </Button>
             </div>
           </div>
-          <div className="panel relative grid aspect-square place-items-center overflow-hidden bg-secondary/60">
-            <span className="text-7xl font-semibold text-primary">{PROFILE.initials}</span>
-            <span className="absolute bottom-5 left-5 text-xs text-muted-foreground">Add your photo here</span>
+          <div className="panel relative aspect-square overflow-hidden">
+            <img
+              src="/profile.png"
+              alt={`${PROFILE.name} — ${PROFILE.title}`}
+              className="size-full object-cover object-top"
+            />
           </div>
         </div>
 
